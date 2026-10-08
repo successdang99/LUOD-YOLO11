@@ -1,0 +1,34 @@
+/.env
+/__pycache__/
+/.ipynb_checkpoints/
+/.github/
+*.py[cod]
+
+# Local applications and notebooks outside the research release.
+/backend/
+/frontend/
+/app.py
+/app_FastAPI.py
+/docker-compose.yml
+/main.py
+/test.py
+/get_FPS.ipynb
+
+# Generated CUDA/Python packaging outputs.
+**/build/
+**/dist/
+**/*.egg-info/
+*.pyd
+*.so
+
+# Keep run metadata and best checkpoints, not generated figures or last checkpoints.
+/models/**/*.png
+/models/**/*.jpg
+/models/**/*.jpeg
+/models/**/weights/last.pt
+
+# Datasets and local evaluation artifacts.
+/DUO_1/
+/URPC2020_1/
+/overlap_audit/
+/runs/
