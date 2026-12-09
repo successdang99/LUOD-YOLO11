@@ -1,0 +1,10 @@
+﻿urpc_split,duo_split,urpc_images,duo_images,exact_pairs,near_candidate_pairs,urpc_images_with_exact_match,duo_images_with_exact_match,urpc_images_with_near_candidate,duo_images_with_near_candidate,urpc_images_flagged_total,duo_images_flagged_total
+train,train,3880,3645,0,1624,0,0,1591,1615,1591,1615
+train,val,3880,520,0,235,0,0,234,235,234,235
+train,test,3880,1043,0,459,0,0,458,457,458,457
+val,train,554,3645,0,213,0,0,209,212,209,212
+val,val,554,520,0,29,0,0,29,29,29,29
+val,test,554,1043,0,66,0,0,66,66,66,66
+test,train,1109,3645,0,454,0,0,447,454,447,454
+test,val,1109,520,0,67,0,0,67,67,67,67
+test,test,1109,1043,0,119,0,0,119,119,119,119
