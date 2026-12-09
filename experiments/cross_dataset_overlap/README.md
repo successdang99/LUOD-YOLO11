@@ -1,6 +1,13 @@
 # Cross-dataset image overlap
 
-The audit used the study's YOLO-format versions of [DUO](https://github.com/chongweiliu/DUO) and [URPC2020](https://openi.pcl.ac.cn/OpenOrcinus_orca/URPC2020_dataset/datasets). Their local dataset roots are `DUO_1` and `URPC2020_1`. The study's train, validation, and test paths are `train/images`, `valid/images`, and `test/images`, respectively. The manifests identify the exact test images by paths relative to the common parent of the two dataset roots, using Windows-style backslashes. On POSIX systems, replace backslashes with forward slashes when resolving the paths.
+The experiments use the reorganized datasets provided by Zhao et al. in their FEB-YOLOv8 study.
+
+- [DUO_1 on Figshare](https://doi.org/10.6084/m9.figshare.26661460)
+- [URPC2020_1 on Figshare](https://doi.org/10.6084/m9.figshare.26660224)
+
+Zhao et al., “FEB-YOLOv8: A multi-scale lightweight detection model for underwater object detection,” PLOS ONE, 2024. [Article DOI](https://doi.org/10.1371/journal.pone.0311173)
+
+The study's train, validation, and test paths are `train/images`, `valid/images`, and `test/images`, respectively. The manifests identify the exact test images by paths relative to the common parent of the two dataset roots, using Windows-style backslashes. On POSIX systems, replace backslashes with forward slashes when resolving the paths.
 
 | Target test dataset | Train / validation / test | Candidate pairs against source train + validation | Unique test images excluded | Test images retained |
 |---|---:|---:|---:|---:|
