@@ -4,11 +4,6 @@
 
 ## Recompute the statistics
 
-From the repository root:
-
-```sh
-python -m pip install scipy
-python experiments/multi_seed/recompute_statistics.py
-```
-
 For each dataset, model, and metric, the script computes the arithmetic mean and sample standard deviation (denominator n - 1). To compare models, it pairs results by dataset and seed, then applies a two-sided paired t-test to the five proposed-minus-baseline differences for each metric. Mean differences are in percentage points. The script reports unadjusted p-values. With five pairs, the paired t-test relies on the differences being approximately normally distributed and independent across seeds.
+
+In a spreadsheet, use `AVERAGE` and `STDEV.S` for the five runs per model. Align the proposed and baseline values by seed in two columns, then use `T.TEST(proposed_range, baseline_range, 2, 1)` to obtain the two-sided paired p-value. Repeat for each dataset and AP metric.
