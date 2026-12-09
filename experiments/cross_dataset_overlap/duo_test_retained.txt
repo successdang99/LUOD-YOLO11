@@ -1,0 +1,520 @@
+DUO_1\test\images\1016.jpg
+DUO_1\test\images\1026.jpg
+DUO_1\test\images\104.jpg
+DUO_1\test\images\1054.jpg
+DUO_1\test\images\1056.jpg
+DUO_1\test\images\1071.jpg
+DUO_1\test\images\1091.jpg
+DUO_1\test\images\1141.jpg
+DUO_1\test\images\1152.jpg
+DUO_1\test\images\1170.jpg
+DUO_1\test\images\1177.jpg
+DUO_1\test\images\1222.jpg
+DUO_1\test\images\1224.jpg
+DUO_1\test\images\1227.jpg
+DUO_1\test\images\1244.jpg
+DUO_1\test\images\1248.jpg
+DUO_1\test\images\1261.jpg
+DUO_1\test\images\1262.jpg
+DUO_1\test\images\1273.jpg
+DUO_1\test\images\1276.jpg
+DUO_1\test\images\1277.jpg
+DUO_1\test\images\1295.jpg
+DUO_1\test\images\1299.jpg
+DUO_1\test\images\13.jpg
+DUO_1\test\images\1319.jpg
+DUO_1\test\images\1338.jpg
+DUO_1\test\images\1340.jpg
+DUO_1\test\images\136.jpg
+DUO_1\test\images\1362.jpg
+DUO_1\test\images\1369.jpg
+DUO_1\test\images\1380.jpg
+DUO_1\test\images\1383.jpg
+DUO_1\test\images\1392.jpg
+DUO_1\test\images\1412.jpg
+DUO_1\test\images\1425.jpg
+DUO_1\test\images\1478.jpg
+DUO_1\test\images\1491.jpg
+DUO_1\test\images\1516.jpg
+DUO_1\test\images\1538.jpg
+DUO_1\test\images\1556.jpg
+DUO_1\test\images\1557.jpg
+DUO_1\test\images\1565.jpg
+DUO_1\test\images\1587.jpg
+DUO_1\test\images\1590.jpg
+DUO_1\test\images\1598.jpg
+DUO_1\test\images\1602.jpg
+DUO_1\test\images\1609.jpg
+DUO_1\test\images\1610.jpg
+DUO_1\test\images\1615.jpg
+DUO_1\test\images\1625.jpg
+DUO_1\test\images\1627.jpg
+DUO_1\test\images\1632.jpg
+DUO_1\test\images\1637.jpg
+DUO_1\test\images\1651.jpg
+DUO_1\test\images\1657.jpg
+DUO_1\test\images\1666.jpg
+DUO_1\test\images\1669.jpg
+DUO_1\test\images\1681.jpg
+DUO_1\test\images\1686.jpg
+DUO_1\test\images\169.jpg
+DUO_1\test\images\1699.jpg
+DUO_1\test\images\1711.jpg
+DUO_1\test\images\1716.jpg
+DUO_1\test\images\1719.jpg
+DUO_1\test\images\1742.jpg
+DUO_1\test\images\1764.jpg
+DUO_1\test\images\1795.jpg
+DUO_1\test\images\1796.jpg
+DUO_1\test\images\1798.jpg
+DUO_1\test\images\1826.jpg
+DUO_1\test\images\183.jpg
+DUO_1\test\images\1830.jpg
+DUO_1\test\images\184.jpg
+DUO_1\test\images\1842.jpg
+DUO_1\test\images\1846.jpg
+DUO_1\test\images\1847.jpg
+DUO_1\test\images\1852.jpg
+DUO_1\test\images\1853.jpg
+DUO_1\test\images\1865.jpg
+DUO_1\test\images\1871.jpg
+DUO_1\test\images\1882.jpg
+DUO_1\test\images\189.jpg
+DUO_1\test\images\1894.jpg
+DUO_1\test\images\1913.jpg
+DUO_1\test\images\1920.jpg
+DUO_1\test\images\1949.jpg
+DUO_1\test\images\1956.jpg
+DUO_1\test\images\1958.jpg
+DUO_1\test\images\1976.jpg
+DUO_1\test\images\1979.jpg
+DUO_1\test\images\1991.jpg
+DUO_1\test\images\2006.jpg
+DUO_1\test\images\201.jpg
+DUO_1\test\images\2012.jpg
+DUO_1\test\images\2019.jpg
+DUO_1\test\images\2021.jpg
+DUO_1\test\images\2033.jpg
+DUO_1\test\images\2036.jpg
+DUO_1\test\images\2052.jpg
+DUO_1\test\images\2064.jpg
+DUO_1\test\images\2071.jpg
+DUO_1\test\images\2081.jpg
+DUO_1\test\images\2085.jpg
+DUO_1\test\images\2088.jpg
+DUO_1\test\images\2105.jpg
+DUO_1\test\images\2108.jpg
+DUO_1\test\images\2109.jpg
+DUO_1\test\images\2110.jpg
+DUO_1\test\images\2113.jpg
+DUO_1\test\images\2124.jpg
+DUO_1\test\images\2149.jpg
+DUO_1\test\images\2152.jpg
+DUO_1\test\images\2154.jpg
+DUO_1\test\images\2162.jpg
+DUO_1\test\images\2169.jpg
+DUO_1\test\images\2170.jpg
+DUO_1\test\images\2173.jpg
+DUO_1\test\images\2199.jpg
+DUO_1\test\images\2209.jpg
+DUO_1\test\images\2212.jpg
+DUO_1\test\images\2214.jpg
+DUO_1\test\images\2220.jpg
+DUO_1\test\images\2221.jpg
+DUO_1\test\images\2239.jpg
+DUO_1\test\images\2255.jpg
+DUO_1\test\images\2258.jpg
+DUO_1\test\images\2263.jpg
+DUO_1\test\images\2270.jpg
+DUO_1\test\images\2277.jpg
+DUO_1\test\images\2281.jpg
+DUO_1\test\images\2290.jpg
+DUO_1\test\images\2302.jpg
+DUO_1\test\images\2316.jpg
+DUO_1\test\images\2323.jpg
+DUO_1\test\images\2325.jpg
+DUO_1\test\images\2333.jpg
+DUO_1\test\images\2351.jpg
+DUO_1\test\images\2356.jpg
+DUO_1\test\images\2363.jpg
+DUO_1\test\images\2379.jpg
+DUO_1\test\images\2382.jpg
+DUO_1\test\images\2407.jpg
+DUO_1\test\images\2419.jpg
+DUO_1\test\images\2425.jpg
+DUO_1\test\images\2429.jpg
+DUO_1\test\images\2440.jpg
+DUO_1\test\images\2446.jpg
+DUO_1\test\images\2469.jpg
+DUO_1\test\images\2475.jpg
+DUO_1\test\images\2485.jpg
+DUO_1\test\images\249.jpg
+DUO_1\test\images\2492.jpg
+DUO_1\test\images\2494.jpg
+DUO_1\test\images\2504.jpg
+DUO_1\test\images\2506.jpg
+DUO_1\test\images\251.jpg
+DUO_1\test\images\2532.jpg
+DUO_1\test\images\2561.jpg
+DUO_1\test\images\2563.jpg
+DUO_1\test\images\2577.jpg
+DUO_1\test\images\258.jpg
+DUO_1\test\images\2595.jpg
+DUO_1\test\images\2596.jpg
+DUO_1\test\images\260.jpg
+DUO_1\test\images\2607.jpg
+DUO_1\test\images\2626.jpg
+DUO_1\test\images\2628.jpg
+DUO_1\test\images\2629.jpg
+DUO_1\test\images\2638.jpg
+DUO_1\test\images\2657.jpg
+DUO_1\test\images\2666.jpg
+DUO_1\test\images\2693.jpg
+DUO_1\test\images\2696.jpg
+DUO_1\test\images\2719.jpg
+DUO_1\test\images\2733.jpg
+DUO_1\test\images\2736.jpg
+DUO_1\test\images\2742.jpg
+DUO_1\test\images\2744.jpg
+DUO_1\test\images\2763.jpg
+DUO_1\test\images\2774.jpg
+DUO_1\test\images\2782.jpg
+DUO_1\test\images\2788.jpg
+DUO_1\test\images\2794.jpg
+DUO_1\test\images\28.jpg
+DUO_1\test\images\280.jpg
+DUO_1\test\images\2809.jpg
+DUO_1\test\images\2823.jpg
+DUO_1\test\images\2840.jpg
+DUO_1\test\images\2848.jpg
+DUO_1\test\images\285.jpg
+DUO_1\test\images\2869.jpg
+DUO_1\test\images\2874.jpg
+DUO_1\test\images\2884.jpg
+DUO_1\test\images\29.jpg
+DUO_1\test\images\2906.jpg
+DUO_1\test\images\2912.jpg
+DUO_1\test\images\2924.jpg
+DUO_1\test\images\2926.jpg
+DUO_1\test\images\2947.jpg
+DUO_1\test\images\2954.jpg
+DUO_1\test\images\3.jpg
+DUO_1\test\images\319.jpg
+DUO_1\test\images\32.jpg
+DUO_1\test\images\321.jpg
+DUO_1\test\images\332.jpg
+DUO_1\test\images\338.jpg
+DUO_1\test\images\344.jpg
+DUO_1\test\images\345.jpg
+DUO_1\test\images\359.jpg
+DUO_1\test\images\371.jpg
+DUO_1\test\images\385.jpg
+DUO_1\test\images\386.jpg
+DUO_1\test\images\387.jpg
+DUO_1\test\images\388.jpg
+DUO_1\test\images\391.jpg
+DUO_1\test\images\396.jpg
+DUO_1\test\images\402.jpg
+DUO_1\test\images\408.jpg
+DUO_1\test\images\443.jpg
+DUO_1\test\images\447.jpg
+DUO_1\test\images\449.jpg
+DUO_1\test\images\45.jpg
+DUO_1\test\images\456.jpg
+DUO_1\test\images\459.jpg
+DUO_1\test\images\467.jpg
+DUO_1\test\images\484.jpg
+DUO_1\test\images\485.jpg
+DUO_1\test\images\505.jpg
+DUO_1\test\images\507.jpg
+DUO_1\test\images\510.jpg
+DUO_1\test\images\519.jpg
+DUO_1\test\images\524.jpg
+DUO_1\test\images\5274.jpg
+DUO_1\test\images\5275.jpg
+DUO_1\test\images\5280.jpg
+DUO_1\test\images\5288.jpg
+DUO_1\test\images\5293.jpg
+DUO_1\test\images\5311.jpg
+DUO_1\test\images\5351.jpg
+DUO_1\test\images\5354.jpg
+DUO_1\test\images\5359.jpg
+DUO_1\test\images\5362.jpg
+DUO_1\test\images\5365.jpg
+DUO_1\test\images\5377.jpg
+DUO_1\test\images\5385.jpg
+DUO_1\test\images\5392.jpg
+DUO_1\test\images\5400.jpg
+DUO_1\test\images\5430.jpg
+DUO_1\test\images\544.jpg
+DUO_1\test\images\546.jpg
+DUO_1\test\images\5517.jpg
+DUO_1\test\images\5520.jpg
+DUO_1\test\images\5529.jpg
+DUO_1\test\images\5532.jpg
+DUO_1\test\images\5545.jpg
+DUO_1\test\images\5547.jpg
+DUO_1\test\images\5564.jpg
+DUO_1\test\images\5568.jpg
+DUO_1\test\images\5569.jpg
+DUO_1\test\images\5581.jpg
+DUO_1\test\images\5585.jpg
+DUO_1\test\images\56.jpg
+DUO_1\test\images\5609.jpg
+DUO_1\test\images\5624.jpg
+DUO_1\test\images\5642.jpg
+DUO_1\test\images\5647.jpg
+DUO_1\test\images\5658.jpg
+DUO_1\test\images\5672.jpg
+DUO_1\test\images\5673.jpg
+DUO_1\test\images\5676.jpg
+DUO_1\test\images\570.jpg
+DUO_1\test\images\5712.jpg
+DUO_1\test\images\5720.jpg
+DUO_1\test\images\5723.jpg
+DUO_1\test\images\5742.jpg
+DUO_1\test\images\5776.jpg
+DUO_1\test\images\5786.jpg
+DUO_1\test\images\5788.jpg
+DUO_1\test\images\58.jpg
+DUO_1\test\images\5809.jpg
+DUO_1\test\images\5829.jpg
+DUO_1\test\images\583.jpg
+DUO_1\test\images\5832.jpg
+DUO_1\test\images\5871.jpg
+DUO_1\test\images\588.jpg
+DUO_1\test\images\5880.jpg
+DUO_1\test\images\5881.jpg
+DUO_1\test\images\5903.jpg
+DUO_1\test\images\5910.jpg
+DUO_1\test\images\5913.jpg
+DUO_1\test\images\592.jpg
+DUO_1\test\images\5920.jpg
+DUO_1\test\images\5942.jpg
+DUO_1\test\images\5948.jpg
+DUO_1\test\images\5985.jpg
+DUO_1\test\images\5996.jpg
+DUO_1\test\images\5999.jpg
+DUO_1\test\images\6000.jpg
+DUO_1\test\images\6006.jpg
+DUO_1\test\images\6013.jpg
+DUO_1\test\images\602.jpg
+DUO_1\test\images\6035.jpg
+DUO_1\test\images\6043.jpg
+DUO_1\test\images\6061.jpg
+DUO_1\test\images\6063.jpg
+DUO_1\test\images\6080.jpg
+DUO_1\test\images\6095.jpg
+DUO_1\test\images\6098.jpg
+DUO_1\test\images\6111.jpg
+DUO_1\test\images\6122.jpg
+DUO_1\test\images\6139.jpg
+DUO_1\test\images\6141.jpg
+DUO_1\test\images\6159.jpg
+DUO_1\test\images\6172.jpg
+DUO_1\test\images\6190.jpg
+DUO_1\test\images\6199.jpg
+DUO_1\test\images\620.jpg
+DUO_1\test\images\6212.jpg
+DUO_1\test\images\6220.jpg
+DUO_1\test\images\6221.jpg
+DUO_1\test\images\6239.jpg
+DUO_1\test\images\6246.jpg
+DUO_1\test\images\6278.jpg
+DUO_1\test\images\6281.jpg
+DUO_1\test\images\6298.jpg
+DUO_1\test\images\6312.jpg
+DUO_1\test\images\6330.jpg
+DUO_1\test\images\6341.jpg
+DUO_1\test\images\6377.jpg
+DUO_1\test\images\6379.jpg
+DUO_1\test\images\638.jpg
+DUO_1\test\images\6388.jpg
+DUO_1\test\images\6390.jpg
+DUO_1\test\images\6412.jpg
+DUO_1\test\images\6422.jpg
+DUO_1\test\images\6425.jpg
+DUO_1\test\images\6426.jpg
+DUO_1\test\images\643.jpg
+DUO_1\test\images\6436.jpg
+DUO_1\test\images\6444.jpg
+DUO_1\test\images\6448.jpg
+DUO_1\test\images\6451.jpg
+DUO_1\test\images\6452.jpg
+DUO_1\test\images\6456.jpg
+DUO_1\test\images\6457.jpg
+DUO_1\test\images\6463.jpg
+DUO_1\test\images\6472.jpg
+DUO_1\test\images\6473.jpg
+DUO_1\test\images\6497.jpg
+DUO_1\test\images\6505.jpg
+DUO_1\test\images\6528.jpg
+DUO_1\test\images\6531.jpg
+DUO_1\test\images\6545.jpg
+DUO_1\test\images\6558.jpg
+DUO_1\test\images\6566.jpg
+DUO_1\test\images\6572.jpg
+DUO_1\test\images\6585.jpg
+DUO_1\test\images\659.jpg
+DUO_1\test\images\6606.jpg
+DUO_1\test\images\6611.jpg
+DUO_1\test\images\6621.jpg
+DUO_1\test\images\6622.jpg
+DUO_1\test\images\6633.jpg
+DUO_1\test\images\6635.jpg
+DUO_1\test\images\6638.jpg
+DUO_1\test\images\664.jpg
+DUO_1\test\images\6668.jpg
+DUO_1\test\images\686.jpg
+DUO_1\test\images\697.jpg
+DUO_1\test\images\699.jpg
+DUO_1\test\images\710.jpg
+DUO_1\test\images\730.jpg
+DUO_1\test\images\744.jpg
+DUO_1\test\images\759.jpg
+DUO_1\test\images\76.jpg
+DUO_1\test\images\771.jpg
+DUO_1\test\images\780.jpg
+DUO_1\test\images\809.jpg
+DUO_1\test\images\815.jpg
+DUO_1\test\images\822.jpg
+DUO_1\test\images\838.jpg
+DUO_1\test\images\84.jpg
+DUO_1\test\images\843.jpg
+DUO_1\test\images\844.jpg
+DUO_1\test\images\851.jpg
+DUO_1\test\images\853.jpg
+DUO_1\test\images\872.jpg
+DUO_1\test\images\875.jpg
+DUO_1\test\images\878.jpg
+DUO_1\test\images\891.jpg
+DUO_1\test\images\899.jpg
+DUO_1\test\images\902.jpg
+DUO_1\test\images\914.jpg
+DUO_1\test\images\925.jpg
+DUO_1\test\images\926.jpg
+DUO_1\test\images\947.jpg
+DUO_1\test\images\951.jpg
+DUO_1\test\images\964.jpg
+DUO_1\test\images\966.jpg
+DUO_1\test\images\968.jpg
+DUO_1\test\images\973.jpg
+DUO_1\test\images\980.jpg
+DUO_1\test\images\995.jpg
+DUO_1\test\images\DUO1 (1006).jpg
+DUO_1\test\images\DUO1 (1010).jpg
+DUO_1\test\images\DUO1 (1011).jpg
+DUO_1\test\images\DUO1 (1034).jpg
+DUO_1\test\images\DUO1 (1036).jpg
+DUO_1\test\images\DUO1 (104).jpg
+DUO_1\test\images\DUO1 (1040).jpg
+DUO_1\test\images\DUO1 (1049).jpg
+DUO_1\test\images\DUO1 (1050).jpg
+DUO_1\test\images\DUO1 (1053).jpg
+DUO_1\test\images\DUO1 (1057).jpg
+DUO_1\test\images\DUO1 (11).jpg
+DUO_1\test\images\DUO1 (110).jpg
+DUO_1\test\images\DUO1 (1102).jpg
+DUO_1\test\images\DUO1 (1104).jpg
+DUO_1\test\images\DUO1 (1110).jpg
+DUO_1\test\images\DUO1 (123).jpg
+DUO_1\test\images\DUO1 (127).jpg
+DUO_1\test\images\DUO1 (13).jpg
+DUO_1\test\images\DUO1 (132).jpg
+DUO_1\test\images\DUO1 (15).jpg
+DUO_1\test\images\DUO1 (151).jpg
+DUO_1\test\images\DUO1 (158).jpg
+DUO_1\test\images\DUO1 (174).jpg
+DUO_1\test\images\DUO1 (187).jpg
+DUO_1\test\images\DUO1 (199).jpg
+DUO_1\test\images\DUO1 (203).jpg
+DUO_1\test\images\DUO1 (210).jpg
+DUO_1\test\images\DUO1 (217).jpg
+DUO_1\test\images\DUO1 (222).jpg
+DUO_1\test\images\DUO1 (256).jpg
+DUO_1\test\images\DUO1 (280).jpg
+DUO_1\test\images\DUO1 (30).jpg
+DUO_1\test\images\DUO1 (300).jpg
+DUO_1\test\images\DUO1 (321).jpg
+DUO_1\test\images\DUO1 (325).jpg
+DUO_1\test\images\DUO1 (326).jpg
+DUO_1\test\images\DUO1 (332).jpg
+DUO_1\test\images\DUO1 (333).jpg
+DUO_1\test\images\DUO1 (344).jpg
+DUO_1\test\images\DUO1 (345).jpg
+DUO_1\test\images\DUO1 (350).jpg
+DUO_1\test\images\DUO1 (352).jpg
+DUO_1\test\images\DUO1 (355).jpg
+DUO_1\test\images\DUO1 (363).jpg
+DUO_1\test\images\DUO1 (372).jpg
+DUO_1\test\images\DUO1 (373).jpg
+DUO_1\test\images\DUO1 (384).jpg
+DUO_1\test\images\DUO1 (401).jpg
+DUO_1\test\images\DUO1 (404).jpg
+DUO_1\test\images\DUO1 (419).jpg
+DUO_1\test\images\DUO1 (423).jpg
+DUO_1\test\images\DUO1 (426).jpg
+DUO_1\test\images\DUO1 (432).jpg
+DUO_1\test\images\DUO1 (455).jpg
+DUO_1\test\images\DUO1 (475).jpg
+DUO_1\test\images\DUO1 (477).jpg
+DUO_1\test\images\DUO1 (481).jpg
+DUO_1\test\images\DUO1 (499).jpg
+DUO_1\test\images\DUO1 (50).jpg
+DUO_1\test\images\DUO1 (500).jpg
+DUO_1\test\images\DUO1 (510).jpg
+DUO_1\test\images\DUO1 (516).jpg
+DUO_1\test\images\DUO1 (519).jpg
+DUO_1\test\images\DUO1 (534).jpg
+DUO_1\test\images\DUO1 (537).jpg
+DUO_1\test\images\DUO1 (540).jpg
+DUO_1\test\images\DUO1 (55).jpg
+DUO_1\test\images\DUO1 (551).jpg
+DUO_1\test\images\DUO1 (559).jpg
+DUO_1\test\images\DUO1 (560).jpg
+DUO_1\test\images\DUO1 (568).jpg
+DUO_1\test\images\DUO1 (57).jpg
+DUO_1\test\images\DUO1 (571).jpg
+DUO_1\test\images\DUO1 (596).jpg
+DUO_1\test\images\DUO1 (62).jpg
+DUO_1\test\images\DUO1 (639).jpg
+DUO_1\test\images\DUO1 (641).jpg
+DUO_1\test\images\DUO1 (651).jpg
+DUO_1\test\images\DUO1 (652).jpg
+DUO_1\test\images\DUO1 (658).jpg
+DUO_1\test\images\DUO1 (670).jpg
+DUO_1\test\images\DUO1 (684).jpg
+DUO_1\test\images\DUO1 (688).jpg
+DUO_1\test\images\DUO1 (692).jpg
+DUO_1\test\images\DUO1 (70).jpg
+DUO_1\test\images\DUO1 (706).jpg
+DUO_1\test\images\DUO1 (731).jpg
+DUO_1\test\images\DUO1 (756).jpg
+DUO_1\test\images\DUO1 (759).jpg
+DUO_1\test\images\DUO1 (778).jpg
+DUO_1\test\images\DUO1 (796).jpg
+DUO_1\test\images\DUO1 (798).jpg
+DUO_1\test\images\DUO1 (804).jpg
+DUO_1\test\images\DUO1 (808).jpg
+DUO_1\test\images\DUO1 (809).jpg
+DUO_1\test\images\DUO1 (810).jpg
+DUO_1\test\images\DUO1 (811).jpg
+DUO_1\test\images\DUO1 (813).jpg
+DUO_1\test\images\DUO1 (816).jpg
+DUO_1\test\images\DUO1 (820).jpg
+DUO_1\test\images\DUO1 (830).jpg
+DUO_1\test\images\DUO1 (850).jpg
+DUO_1\test\images\DUO1 (851).jpg
+DUO_1\test\images\DUO1 (862).jpg
+DUO_1\test\images\DUO1 (868).jpg
+DUO_1\test\images\DUO1 (872).jpg
+DUO_1\test\images\DUO1 (877).jpg
+DUO_1\test\images\DUO1 (888).jpg
+DUO_1\test\images\DUO1 (910).jpg
+DUO_1\test\images\DUO1 (918).jpg
+DUO_1\test\images\DUO1 (937).jpg
+DUO_1\test\images\DUO1 (967).jpg
+DUO_1\test\images\DUO1 (969).jpg
+DUO_1\test\images\DUO1 (976).jpg
+DUO_1\test\images\DUO1 (979).jpg
+DUO_1\test\images\DUO1 (989).jpg
